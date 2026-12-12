@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Shipment xmlns="http://example.com/internal/shipment/v1">
+    <Id>SH789</Id>
+    <Status>EXC</Status>
+    <Consignee>Zoë &amp; José Müller-O'Brien (R1 250,00 €)</Consignee>
+    <Events>
+        <Event><Location>Cape Town &lt;Depot 3&gt;</Location><Code>EXC</Code></Event>
+    </Events>
+</Shipment>

@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- L1: framework self-tests + every stylesheet against its golden files. No ACE / MQ needed. -->
+<suite name="XSLT Golden - L1 Stylesheet" verbose="1">
+    <listeners>
+        <listener class-name="com.qa.ocp.xslt.SummaryListener"/>
+    </listeners>
+    <test name="Framework self-tests">
+        <classes><class name="com.qa.ocp.xslt.FrameworkSelfTest"/></classes>
+    </test>
+    <test name="L1 stylesheet vs golden">
+        <classes><class name="com.qa.ocp.xslt.L1StylesheetTest"/></classes>
+    </test>
+</suite>

@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="XSLT Golden - All levels" verbose="1">
+    <listeners>
+        <listener class-name="com.qa.ocp.xslt.SummaryListener"/>
+    </listeners>
+    <test name="Framework self-tests">
+        <classes><class name="com.qa.ocp.xslt.FrameworkSelfTest"/></classes>
+    </test>
+    <test name="L1 stylesheet vs golden">
+        <classes><class name="com.qa.ocp.xslt.L1StylesheetTest"/></classes>
+    </test>
+    <test name="L2 flow on OCP vs golden">
+        <classes><class name="com.qa.ocp.xslt.L2FlowOnOcpTest"/></classes>
+    </test>
+</suite>

@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- L2/L3: golden inputs through the real flows on OCP via MQ (and FTP). Needs config/<env>.properties. -->
+<suite name="XSLT Golden - L2 Flow on OCP" verbose="1">
+    <listeners>
+        <listener class-name="com.qa.ocp.xslt.SummaryListener"/>
+    </listeners>
+    <test name="L2 flow on OCP vs golden">
+        <classes><class name="com.qa.ocp.xslt.L2FlowOnOcpTest"/></classes>
+    </test>
+</suite>

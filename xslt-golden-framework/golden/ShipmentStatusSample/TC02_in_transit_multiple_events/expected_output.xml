@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PartnerUpdate partner="ACME">
+    <Header>
+        <GeneratedAt>2026-11-30T14:23:41</GeneratedAt>
+        <Reference>SH456</Reference>
+    </Header>
+    <State>IN_TRANSIT</State>
+    <Events count="3">
+        <Event seq="1"><Location>Durban</Location><Code>PUP</Code></Event>
+        <Event seq="2"><Location>Pietermaritzburg</Location><Code>ARR</Code></Event>
+        <Event seq="3"><Location>Johannesburg</Location><Code>ARR</Code></Event>
+    </Events>
+</PartnerUpdate>

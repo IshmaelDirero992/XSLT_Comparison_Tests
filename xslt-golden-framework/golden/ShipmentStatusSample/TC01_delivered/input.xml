@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Shipment xmlns="http://example.com/internal/shipment/v1">
+    <Id>SH123</Id>
+    <Status>DLV</Status>
+    <Consignee>Thabo Mokoena</Consignee>
+    <Events>
+        <Event><Location>Johannesburg</Location><Code>DLV</Code></Event>
+    </Events>
+</Shipment>

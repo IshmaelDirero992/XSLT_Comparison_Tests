@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Shipment xmlns="http://example.com/internal/shipment/v1">
+    <Id>SH456</Id>
+    <Status>ARR</Status>
+    <Events>
+        <Event><Location>Durban</Location><Code>PUP</Code></Event>
+        <Event><Location>Pietermaritzburg</Location><Code>ARR</Code></Event>
+        <Event><Location>Johannesburg</Location><Code>ARR</Code></Event>
+    </Events>
+</Shipment>

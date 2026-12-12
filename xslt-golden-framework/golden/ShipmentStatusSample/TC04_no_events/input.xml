@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Shipment xmlns="http://example.com/internal/shipment/v1">
+    <Id>SH000</Id>
+    <Status>OFD</Status>
+    <Consignee></Consignee>
+    <Events/>
+</Shipment>
