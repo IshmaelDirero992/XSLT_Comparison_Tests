@@ -5,7 +5,7 @@
                 xmlns:s="http://example.com/internal/shipment/v1">
     <xsl:output method="text" encoding="UTF-8"/>
     <xsl:param name="runTimestamp" select="''"/>
-    <xsl:variable name="crlf" select="'&#13;&#10;'"/>
+    <xsl:variable name="crlf" select="'&#13;'"/>
 
     <xsl:template match="/s:Shipment">
         <xsl:value-of select="concat('HDR,', s:Id, ',', $runTimestamp, $crlf)"/>
