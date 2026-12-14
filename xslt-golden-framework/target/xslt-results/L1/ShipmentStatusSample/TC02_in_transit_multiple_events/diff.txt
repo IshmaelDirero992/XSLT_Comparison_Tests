@@ -1,0 +1,5 @@
+Case:   ShipmentStatusSample / TC02_in_transit_multiple_events
+Level:  L1
+Result: PASS
+
+MATCH - output is identical to the golden file (after masking).

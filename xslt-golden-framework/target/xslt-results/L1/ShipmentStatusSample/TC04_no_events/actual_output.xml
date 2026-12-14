@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><PartnerUpdate partner="ACME">
+    <Header>
+        <GeneratedAt>2026-12-12T09:00:00</GeneratedAt>
+        <Reference>SH000</Reference>
+    </Header>
+    <State>OUT_FOR_DELIVERY</State>
+    <Consignee/>
+    <Events count="0"/>
+</PartnerUpdate>

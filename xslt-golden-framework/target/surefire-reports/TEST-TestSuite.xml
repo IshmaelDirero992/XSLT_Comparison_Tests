@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="3.828" tests="36" errors="0" skipped="1" failures="1">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\ext.ishmael.direro\ACE 2 OCP Test Migration Project\OCP SIT\SPRINT 5\XSLT TESTs\XSLT Comparisn Test Framework\XSLT_Comparison_Tests\xslt-golden-framework\target\test-classes;C:\Users\ext.ishmael.direro\ACE 2 OCP Test Migration Project\OCP SIT\SPRINT 5\XSLT TESTs\XSLT Comparisn Test Framework\XSLT_Comparison_Tests\xslt-golden-framework\target\classes;C:\Users\ext.ishmael.direro\.m2\repository\org\xmlunit\xmlunit-core\2.10.0\xmlunit-core-2.10.0.jar;C:\Users\ext.ishmael.direro\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar;C:\Users\ext.ishmael.direro\.m2\repository\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\ext.ishmael.direro\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\com\ibm\mq\com.ibm.mq.allclient\9.4.1.0\com.ibm.mq.allclient-9.4.1.0.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.78.1\bcprov-jdk18on-1.78.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.78.1\bcpkix-jdk18on-1.78.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.78.1\bcutil-jdk18on-1.78.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\javax\jms\javax.jms-api\2.0.1\javax.jms-api-2.0.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\json\json\20240303\json-20240303.jar;C:\Users\ext.ishmael.direro\.m2\repository\commons-net\commons-net\3.11.1\commons-net-3.11.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\slf4j\slf4j-simple\2.0.16\slf4j-simple-2.0.16.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="Africa/Johannesburg"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ZA"/>
+    <property name="sun.boot.library.path" value="C:\Users\ext.ishmael.direro\AppData\Local\jdks\jdk-25.0.2\bin"/>
+    <property name="sun.java.command" value="C:\Users\ext.ishmael.direro\AppData\Local\Temp\surefire6552447760773288450\surefirebooter-20261214230803829_3.jar C:\Users\ext.ishmael.direro\AppData\Local\Temp\surefire6552447760773288450 2026-12-14T23-08-03_246-jvmRun1 surefire-20261214230803829_1tmp surefire_0-20261214230803829_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\ext.ishmael.direro\ACE 2 OCP Test Migration Project\OCP SIT\SPRINT 5\XSLT TESTs\XSLT Comparisn Test Framework\XSLT_Comparison_Tests\xslt-golden-framework\target\test-classes;C:\Users\ext.ishmael.direro\ACE 2 OCP Test Migration Project\OCP SIT\SPRINT 5\XSLT TESTs\XSLT Comparisn Test Framework\XSLT_Comparison_Tests\xslt-golden-framework\target\classes;C:\Users\ext.ishmael.direro\.m2\repository\org\xmlunit\xmlunit-core\2.10.0\xmlunit-core-2.10.0.jar;C:\Users\ext.ishmael.direro\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar;C:\Users\ext.ishmael.direro\.m2\repository\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\ext.ishmael.direro\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\com\ibm\mq\com.ibm.mq.allclient\9.4.1.0\com.ibm.mq.allclient-9.4.1.0.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.78.1\bcprov-jdk18on-1.78.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.78.1\bcpkix-jdk18on-1.78.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.78.1\bcutil-jdk18on-1.78.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\javax\jms\javax.jms-api\2.0.1\javax.jms-api-2.0.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\json\json\20240303\json-20240303.jar;C:\Users\ext.ishmael.direro\.m2\repository\commons-net\commons-net\3.11.1\commons-net-3.11.1.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\ext.ishmael.direro\.m2\repository\org\slf4j\slf4j-simple\2.0.16\slf4j-simple-2.0.16.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\ext.ishmael.direro"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Users\ext.ishmael.direro\AppData\Local\jdks\jdk-25.0.2"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\ext.ishmael.direro\ACE 2 OCP Test Migration Project\OCP SIT\SPRINT 5\XSLT TESTs\XSLT Comparisn Test Framework\XSLT_Comparison_Tests\xslt-golden-framework"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\ext.ishmael.direro\AppData\Local\Temp\surefire6552447760773288450\surefirebooter-20261214230803829_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.2+10-LTS"/>
+    <property name="user.name" value="ext.ishmael.direro"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-13053607"/>
+    <property name="localRepository" value="C:\Users\ext.ishmael.direro\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\EXTISH~1.DIR\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.2"/>
+    <property name="user.dir" value="C:\Users\ext.ishmael.direro\ACE 2 OCP Test Migration Project\OCP SIT\SPRINT 5\XSLT TESTs\XSLT Comparisn Test Framework\XSLT_Comparison_Tests\xslt-golden-framework"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\ext.ishmael.direro\AppData\Local\jdks\jdk-25.0.2\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\ext.ishmael.direro\AppData\Local\jdks\jdk-25.0.2\bin;C:\Users\ext.ishmael.direro\.maven\maven-3.9.15\bin;C:\Users\ext.ishmael.direro\AppData\Local\jdks\jdk-25.0.2\bin;C:\Users\ext.ishmael.direro\.maven\maven-3.9.15\bin;C:\Users\ext.ishmael.direro\AppData\Local\jdks\jdk-25.0.2\bin;C:\Users\ext.ishmael.direro\.maven\maven-3.9.15\bin;c:\Users\ext.ishmael.direro\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\ext.ishmael.direro\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Microsoft VS Code\bin;C:\Users\ext.ishmael.direro\AppData\Local\Microsoft\WindowsApps;;c:\Users\ext.ishmael.direro\.vscode\extensions\vscjava.vscode-java-debug-0.60.0\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="25.0.2+10-LTS"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="emptyOutputFailsWithHint" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.007"/>
+  <testcase name="identicalXmlPasses" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.207"/>
+  <testcase name="malformedOutputFails" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.009"/>
+  <testcase name="maskedAttributeAndXPathAreIgnored" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.105"/>
+  <testcase name="maskedElementIsIgnoredButOthersStillChecked" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.065"/>
+  <testcase name="missingElementIsCaught" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.034"/>
+  <testcase name="missingStylesheetGivesClearError" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.002"/>
+  <testcase name="namespaceChangeIsCaught" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.024"/>
+  <testcase name="textCompareCatchesLineDifferenceAndMasks" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.003"/>
+  <testcase name="textCompareCatchesWrongEncoding" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.002"/>
+  <testcase name="textCompareEnforcesLineEndings" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.001"/>
+  <testcase name="transformerAppliesParametersAndImports" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.24"/>
+  <testcase name="valueChangeIsCaught" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.031"/>
+  <testcase name="whitespaceAndPrefixDifferencesAreIgnored" classname="com.qa.ocp.xslt.FrameworkSelfTest" time="0.033"/>
+  <testcase name="failureReportListsDifferencesAndKeepsReportedCount" classname="com.qa.ocp.xslt.compare.ComparisonResultTest" time="0.005"/>
+  <testcase name="failureTotalCannotBeLessThanDifferenceListSize" classname="com.qa.ocp.xslt.compare.ComparisonResultTest" time="0.002"/>
+  <testcase name="passResultHasNoDifferencesAndHasHumanReadableReport" classname="com.qa.ocp.xslt.compare.ComparisonResultTest" time="0.001"/>
+  <testcase name="singleReasonFailureContainsOneDifference" classname="com.qa.ocp.xslt.compare.ComparisonResultTest" time="0.0"/>
+  <testcase name="invalidIntegerIsNotSilentlyDefaulted" classname="com.qa.ocp.xslt.config.FrameworkConfigTest" time="0.06"/>
+  <testcase name="loadsDefaultAndEnvironmentFilesAndAppliesSystemPropertyOverride" classname="com.qa.ocp.xslt.config.FrameworkConfigTest" time="0.013"/>
+  <testcase name="missingDefaultConfigurationFailsFast" classname="com.qa.ocp.xslt.config.FrameworkConfigTest" time="0.005"/>
+  <testcase name="requireExplainsMissingSettings" classname="com.qa.ocp.xslt.config.FrameworkConfigTest" time="0.012"/>
+  <testcase name="typedAccessorsAndPathResolutionUseConfiguredDefaults" classname="com.qa.ocp.xslt.config.FrameworkConfigTest" time="0.012"/>
+  <testcase name="appliesFlowAndCaseFilters" classname="com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest" time="0.038">
+    <failure message="No flow named &apos;shipmentflow&apos; under C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test8076184422792948735\golden" type="java.lang.IllegalStateException"><![CDATA[java.lang.IllegalStateException: No flow named 'shipmentflow' under C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test8076184422792948735\golden
+	at com.qa.ocp.xslt.discovery.GoldenCaseLoader.loadFlows(GoldenCaseLoader.java:64)
+	at com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest.appliesFlowAndCaseFilters(GoldenCaseLoaderTest.java:133)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+  <testcase name="loadsExpectedAndNegativeCasesAndMergesCaseParameters" classname="com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest" time="0.104">
+    <system-err><![CDATA[23:08:08 WARN GoldenCaseLoader - Skipping C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test1019707802507484790\golden\SkippedWithoutProperties - no flow.properties
+23:08:08 WARN GoldenCaseLoader - Skipping C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test1019707802507484790\golden\Shipment\TC03_missing_expected - needs input.xml and expected_output.* (or expect=error in case.properties)
+23:08:08 INFO GoldenCaseLoader - Loaded 2 golden test case(s) from C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test1019707802507484790\golden
+]]></system-err>
+  </testcase>
+  <testcase name="loadsFlowSettingsAndResolvesStylesheetAgainstProjectRoot" classname="com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest" time="0.014">
+    <system-err><![CDATA[23:08:08 WARN GoldenCaseLoader - Skipping C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test3376437651055633018\golden\SkippedWithoutProperties - no flow.properties
+]]></system-err>
+  </testcase>
+  <testcase name="missingGoldenDirectoryFailsClearly" classname="com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest" time="0.006"/>
+  <testcase name="unknownFlowFilterFailsClearly" classname="com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest" time="0.009"/>
+  <testcase name="flowDefinitionExposesConfigurationAndImmutableCollections" classname="com.qa.ocp.xslt.model.ModelValueTest" time="0.003"/>
+  <testcase name="testCaseUsesCasePropertiesBeforeFlowProperties" classname="com.qa.ocp.xslt.model.ModelValueTest" time="0.002"/>
+  <testcase name="stylesheetMatchesGolden[ShipmentStatusCsvSample / TC01_three_events](1)" classname="com.qa.ocp.xslt.L1StylesheetTest" time="0.163">
+    <system-err><![CDATA[23:08:09 INFO GoldenCaseLoader - Loaded 6 golden test case(s) from C:\Users\ext.ishmael.direro\ACE 2 OCP Test Migration Project\OCP SIT\SPRINT 5\XSLT TESTs\XSLT Comparisn Test Framework\XSLT_Comparison_Tests\xslt-golden-framework\golden
+23:08:09 INFO L1StylesheetTest - ShipmentStatusCsvSample / TC01_three_events -> PASS
+]]></system-err>
+  </testcase>
+  <testcase name="stylesheetMatchesGolden[ShipmentStatusSample / TC01_delivered](2)" classname="com.qa.ocp.xslt.L1StylesheetTest" time="0.238">
+    <system-err><![CDATA[23:08:09 INFO L1StylesheetTest - ShipmentStatusSample / TC01_delivered -> PASS
+]]></system-err>
+  </testcase>
+  <testcase name="stylesheetMatchesGolden[ShipmentStatusSample / TC02_in_transit_multiple_events](3)" classname="com.qa.ocp.xslt.L1StylesheetTest" time="0.108">
+    <system-err><![CDATA[23:08:09 INFO L1StylesheetTest - ShipmentStatusSample / TC02_in_transit_multiple_events -> PASS
+]]></system-err>
+  </testcase>
+  <testcase name="stylesheetMatchesGolden[ShipmentStatusSample / TC03_special_characters](4)" classname="com.qa.ocp.xslt.L1StylesheetTest" time="0.115">
+    <system-err><![CDATA[23:08:09 INFO L1StylesheetTest - ShipmentStatusSample / TC03_special_characters -> PASS
+]]></system-err>
+  </testcase>
+  <testcase name="stylesheetMatchesGolden[ShipmentStatusSample / TC04_no_events](5)" classname="com.qa.ocp.xslt.L1StylesheetTest" time="0.111">
+    <system-err><![CDATA[23:08:09 INFO L1StylesheetTest - ShipmentStatusSample / TC04_no_events -> PASS
+]]></system-err>
+  </testcase>
+  <testcase name="stylesheetMatchesGolden[ShipmentStatusSample / TC90_wrong_namespace_negative](6)" classname="com.qa.ocp.xslt.L1StylesheetTest" time="0.0">
+    <skipped message="ShipmentStatusSample / TC90_wrong_namespace_negative is a negative case (expect=error) - it runs at L2 only"/>
+  </testcase>
+</testsuite>

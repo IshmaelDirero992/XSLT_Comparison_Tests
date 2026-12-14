@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><PartnerUpdate partner="PARTNER-B">
+    <Header>
+        <GeneratedAt>2026-12-12T09:00:00</GeneratedAt>
+        <Reference>SH789</Reference>
+    </Header>
+    <State>EXCEPTION</State>
+    <Consignee>Zoë &amp; José Müller-O'Brien (R1 250,00 €)</Consignee>
+    <Events count="1">
+        <Event seq="1">
+            <Location>Cape Town &lt;Depot 3&gt;</Location>
+            <Code>EXC</Code>
+        </Event>
+    </Events>
+</PartnerUpdate>

@@ -1,0 +1,6 @@
+level,flow,case,description,result,differences,duration_ms,detail
+L1,"ShipmentStatusCsvSample","TC01_three_events","Three events to CSV with CRLF endings; header timestamp masked",PASS,0,118,""
+L1,"ShipmentStatusSample","TC01_delivered","Delivered status maps to DELIVERED (xsl:when branch DLV)",PASS,0,216,""
+L1,"ShipmentStatusSample","TC02_in_transit_multiple_events","Unknown status falls to xsl:otherwise; optional Consignee absent; 3 repeating events",PASS,0,87,""
+L1,"ShipmentStatusSample","TC03_special_characters","Special characters (& < > accents, euro) survive the transform; partner parameter overridden",PASS,0,124,""
+L1,"ShipmentStatusSample","TC04_no_events","Zero repeating records and an element present but empty",PASS,0,100,""

@@ -4,7 +4,13 @@
         <listener class-name="com.qa.ocp.xslt.SummaryListener"/>
     </listeners>
     <test name="Framework self-tests">
-        <classes><class name="com.qa.ocp.xslt.FrameworkSelfTest"/></classes>
+        <classes>
+            <class name="com.qa.ocp.xslt.FrameworkSelfTest"/>
+            <class name="com.qa.ocp.xslt.compare.ComparisonResultTest"/>
+            <class name="com.qa.ocp.xslt.config.FrameworkConfigTest"/>
+            <class name="com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest"/>
+            <class name="com.qa.ocp.xslt.model.ModelValueTest"/>
+        </classes>
     </test>
     <test name="L1 stylesheet vs golden">
         <classes><class name="com.qa.ocp.xslt.L1StylesheetTest"/></classes>

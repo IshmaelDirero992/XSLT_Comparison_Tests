@@ -1,0 +1,8 @@
+com\qa\ocp\xslt\compare\ComparisonResultTest.class
+com\qa\ocp\xslt\FrameworkSelfTest.class
+com\qa\ocp\xslt\SummaryListener.class
+com\qa\ocp\xslt\config\FrameworkConfigTest.class
+com\qa\ocp\xslt\model\ModelValueTest.class
+com\qa\ocp\xslt\discovery\GoldenCaseLoaderTest.class
+com\qa\ocp\xslt\L1StylesheetTest.class
+com\qa\ocp\xslt\L2FlowOnOcpTest.class

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><PartnerUpdate partner="ACME">
+    <Header>
+        <GeneratedAt>2026-12-12T09:00:00</GeneratedAt>
+        <Reference>SH123</Reference>
+    </Header>
+    <State>DELIVERED</State>
+    <Consignee>Thabo Mokoena</Consignee>
+    <Events count="1">
+        <Event seq="1">
+            <Location>Johannesburg</Location>
+            <Code>DLV</Code>
+        </Event>
+    </Events>
+</PartnerUpdate>

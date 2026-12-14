@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="36" passed="34" failed="1" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-14T23:08:07 SAST" name="XSLT Golden - L1 Stylesheet" finished-at="2026-12-14T23:08:09 SAST" duration-ms="2481">
+    <groups>
+    </groups>
+    <test started-at="2026-12-14T23:08:07 SAST" name="Framework self-tests" finished-at="2026-12-14T23:08:08 SAST" duration-ms="1352">
+      <class name="com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="setUp" finished-at="2026-12-14T23:08:08 SAST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="appliesFlowAndCaseFilters()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="appliesFlowAndCaseFilters" finished-at="2026-12-14T23:08:08 SAST" duration-ms="34" status="FAIL">
+          <exception class="java.lang.IllegalStateException">
+            <message>
+              <![CDATA[No flow named 'shipmentflow' under C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test8076184422792948735\golden]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IllegalStateException: No flow named 'shipmentflow' under C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test8076184422792948735\golden
+at com.qa.ocp.xslt.discovery.GoldenCaseLoader.loadFlows(GoldenCaseLoader.java:64)
+at com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest.appliesFlowAndCaseFilters(GoldenCaseLoaderTest.java:133)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IllegalStateException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- appliesFlowAndCaseFilters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="tearDown" finished-at="2026-12-14T23:08:08 SAST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="setUp" finished-at="2026-12-14T23:08:08 SAST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loadsExpectedAndNegativeCasesAndMergesCaseParameters()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="loadsExpectedAndNegativeCasesAndMergesCaseParameters" finished-at="2026-12-14T23:08:08 SAST" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadsExpectedAndNegativeCasesAndMergesCaseParameters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="tearDown" finished-at="2026-12-14T23:08:08 SAST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="setUp" finished-at="2026-12-14T23:08:08 SAST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loadsFlowSettingsAndResolvesStylesheetAgainstProjectRoot()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="loadsFlowSettingsAndResolvesStylesheetAgainstProjectRoot" finished-at="2026-12-14T23:08:08 SAST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadsFlowSettingsAndResolvesStylesheetAgainstProjectRoot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="tearDown" finished-at="2026-12-14T23:08:08 SAST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="setUp" finished-at="2026-12-14T23:08:08 SAST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="missingGoldenDirectoryFailsClearly()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="missingGoldenDirectoryFailsClearly" finished-at="2026-12-14T23:08:08 SAST" duration-ms="7" status="PASS">
+          <exception class="java.lang.IllegalStateException">
+            <message>
+              <![CDATA[Golden folder not found: C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test10974526146195088683\does-not-exist]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IllegalStateException: Golden folder not found: C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test10974526146195088683\does-not-exist
+at com.qa.ocp.xslt.discovery.GoldenCaseLoader.loadFlows(GoldenCaseLoader.java:49)
+at com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest.missingGoldenDirectoryFailsClearly(GoldenCaseLoaderTest.java:145)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IllegalStateException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- missingGoldenDirectoryFailsClearly -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="tearDown" finished-at="2026-12-14T23:08:08 SAST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="setUp" finished-at="2026-12-14T23:08:08 SAST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="unknownFlowFilterFailsClearly()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="unknownFlowFilterFailsClearly" finished-at="2026-12-14T23:08:08 SAST" duration-ms="9" status="PASS">
+          <exception class="java.lang.IllegalStateException">
+            <message>
+              <![CDATA[No flow named 'unknown' under C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test11364105309979646974\golden]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IllegalStateException: No flow named 'unknown' under C:\Users\EXTISH~1.DIR\AppData\Local\Temp\golden-loader-test11364105309979646974\golden
+at com.qa.ocp.xslt.discovery.GoldenCaseLoader.loadFlows(GoldenCaseLoader.java:64)
+at com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest.unknownFlowFilterFailsClearly(GoldenCaseLoaderTest.java:152)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IllegalStateException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- unknownFlowFilterFailsClearly -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest@12e61fe6]" started-at="2026-12-14T23:08:08 SAST" name="tearDown" finished-at="2026-12-14T23:08:08 SAST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest -->
+      <class name="com.qa.ocp.xslt.model.ModelValueTest">
+        <test-method signature="flowDefinitionExposesConfigurationAndImmutableCollections()[pri:0, instance:com.qa.ocp.xslt.model.ModelValueTest@7ee955a8]" started-at="2026-12-14T23:08:08 SAST" name="flowDefinitionExposesConfigurationAndImmutableCollections" finished-at="2026-12-14T23:08:08 SAST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flowDefinitionExposesConfigurationAndImmutableCollections -->
+        <test-method signature="testCaseUsesCasePropertiesBeforeFlowProperties()[pri:0, instance:com.qa.ocp.xslt.model.ModelValueTest@7ee955a8]" started-at="2026-12-14T23:08:08 SAST" name="testCaseUsesCasePropertiesBeforeFlowProperties" finished-at="2026-12-14T23:08:08 SAST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCaseUsesCasePropertiesBeforeFlowProperties -->
+      </class> <!-- com.qa.ocp.xslt.model.ModelValueTest -->
+      <class name="com.qa.ocp.xslt.FrameworkSelfTest">
+        <test-method signature="emptyOutputFailsWithHint()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:07 SAST" name="emptyOutputFailsWithHint" finished-at="2026-12-14T23:08:07 SAST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyOutputFailsWithHint -->
+        <test-method signature="identicalXmlPasses()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:07 SAST" name="identicalXmlPasses" finished-at="2026-12-14T23:08:07 SAST" duration-ms="213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- identicalXmlPasses -->
+        <test-method signature="malformedOutputFails()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:07 SAST" name="malformedOutputFails" finished-at="2026-12-14T23:08:07 SAST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- malformedOutputFails -->
+        <test-method signature="maskedAttributeAndXPathAreIgnored()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:07 SAST" name="maskedAttributeAndXPathAreIgnored" finished-at="2026-12-14T23:08:07 SAST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- maskedAttributeAndXPathAreIgnored -->
+        <test-method signature="maskedElementIsIgnoredButOthersStillChecked()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:07 SAST" name="maskedElementIsIgnoredButOthersStillChecked" finished-at="2026-12-14T23:08:07 SAST" duration-ms="65" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- maskedElementIsIgnoredButOthersStillChecked -->
+        <test-method signature="missingElementIsCaught()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:07 SAST" name="missingElementIsCaught" finished-at="2026-12-14T23:08:07 SAST" duration-ms="34" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- missingElementIsCaught -->
+        <test-method signature="missingStylesheetGivesClearError()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:07 SAST" name="missingStylesheetGivesClearError" finished-at="2026-12-14T23:08:07 SAST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- missingStylesheetGivesClearError -->
+        <test-method signature="namespaceChangeIsCaught()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:07 SAST" name="namespaceChangeIsCaught" finished-at="2026-12-14T23:08:07 SAST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- namespaceChangeIsCaught -->
+        <test-method signature="textCompareCatchesLineDifferenceAndMasks()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:07 SAST" name="textCompareCatchesLineDifferenceAndMasks" finished-at="2026-12-14T23:08:07 SAST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textCompareCatchesLineDifferenceAndMasks -->
+        <test-method signature="textCompareCatchesWrongEncoding()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:07 SAST" name="textCompareCatchesWrongEncoding" finished-at="2026-12-14T23:08:08 SAST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textCompareCatchesWrongEncoding -->
+        <test-method signature="textCompareEnforcesLineEndings()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:08 SAST" name="textCompareEnforcesLineEndings" finished-at="2026-12-14T23:08:08 SAST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textCompareEnforcesLineEndings -->
+        <test-method signature="transformerAppliesParametersAndImports()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:08 SAST" name="transformerAppliesParametersAndImports" finished-at="2026-12-14T23:08:08 SAST" duration-ms="240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- transformerAppliesParametersAndImports -->
+        <test-method signature="valueChangeIsCaught()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:08 SAST" name="valueChangeIsCaught" finished-at="2026-12-14T23:08:08 SAST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- valueChangeIsCaught -->
+        <test-method signature="whitespaceAndPrefixDifferencesAreIgnored()[pri:0, instance:com.qa.ocp.xslt.FrameworkSelfTest@3b07a0d6]" started-at="2026-12-14T23:08:08 SAST" name="whitespaceAndPrefixDifferencesAreIgnored" finished-at="2026-12-14T23:08:08 SAST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- whitespaceAndPrefixDifferencesAreIgnored -->
+      </class> <!-- com.qa.ocp.xslt.FrameworkSelfTest -->
+      <class name="com.qa.ocp.xslt.compare.ComparisonResultTest">
+        <test-method signature="failureReportListsDifferencesAndKeepsReportedCount()[pri:0, instance:com.qa.ocp.xslt.compare.ComparisonResultTest@7b227d8d]" started-at="2026-12-14T23:08:08 SAST" name="failureReportListsDifferencesAndKeepsReportedCount" finished-at="2026-12-14T23:08:08 SAST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- failureReportListsDifferencesAndKeepsReportedCount -->
+        <test-method signature="failureTotalCannotBeLessThanDifferenceListSize()[pri:0, instance:com.qa.ocp.xslt.compare.ComparisonResultTest@7b227d8d]" started-at="2026-12-14T23:08:08 SAST" name="failureTotalCannotBeLessThanDifferenceListSize" finished-at="2026-12-14T23:08:08 SAST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- failureTotalCannotBeLessThanDifferenceListSize -->
+        <test-method signature="passResultHasNoDifferencesAndHasHumanReadableReport()[pri:0, instance:com.qa.ocp.xslt.compare.ComparisonResultTest@7b227d8d]" started-at="2026-12-14T23:08:08 SAST" name="passResultHasNoDifferencesAndHasHumanReadableReport" finished-at="2026-12-14T23:08:08 SAST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- passResultHasNoDifferencesAndHasHumanReadableReport -->
+        <test-method signature="singleReasonFailureContainsOneDifference()[pri:0, instance:com.qa.ocp.xslt.compare.ComparisonResultTest@7b227d8d]" started-at="2026-12-14T23:08:08 SAST" name="singleReasonFailureContainsOneDifference" finished-at="2026-12-14T23:08:08 SAST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- singleReasonFailureContainsOneDifference -->
+      </class> <!-- com.qa.ocp.xslt.compare.ComparisonResultTest -->
+      <class name="com.qa.ocp.xslt.config.FrameworkConfigTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="setUp" finished-at="2026-12-14T23:08:08 SAST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidIntegerIsNotSilentlyDefaulted()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="invalidIntegerIsNotSilentlyDefaulted" finished-at="2026-12-14T23:08:08 SAST" duration-ms="60" status="PASS">
+          <exception class="java.lang.NumberFormatException">
+            <message>
+              <![CDATA[For input string: "not-a-number"]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NumberFormatException: For input string: "not-a-number"
+at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+at java.base/java.lang.Integer.parseInt(Integer.java:565)
+at java.base/java.lang.Integer.parseInt(Integer.java:662)
+at com.qa.ocp.xslt.config.FrameworkConfig.getInt(FrameworkConfig.java:94)
+at com.qa.ocp.xslt.config.FrameworkConfigTest.invalidIntegerIsNotSilentlyDefaulted(FrameworkConfigTest.java:91)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NumberFormatException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidIntegerIsNotSilentlyDefaulted -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="tearDown" finished-at="2026-12-14T23:08:08 SAST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="setUp" finished-at="2026-12-14T23:08:08 SAST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loadsDefaultAndEnvironmentFilesAndAppliesSystemPropertyOverride()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="loadsDefaultAndEnvironmentFilesAndAppliesSystemPropertyOverride" finished-at="2026-12-14T23:08:08 SAST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadsDefaultAndEnvironmentFilesAndAppliesSystemPropertyOverride -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="tearDown" finished-at="2026-12-14T23:08:08 SAST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="setUp" finished-at="2026-12-14T23:08:08 SAST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="missingDefaultConfigurationFailsFast()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="missingDefaultConfigurationFailsFast" finished-at="2026-12-14T23:08:08 SAST" duration-ms="5" status="PASS">
+          <exception class="java.lang.IllegalStateException">
+            <message>
+              <![CDATA[Config file not found: C:\Users\EXTISH~1.DIR\AppData\Local\Temp\framework-config-test7215048417333339435\config\default.properties (run from the project root, or pass -Dproject.root=<path>)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IllegalStateException: Config file not found: C:\Users\EXTISH~1.DIR\AppData\Local\Temp\framework-config-test7215048417333339435\config\default.properties (run from the project root, or pass -Dproject.root=<path>)
+at com.qa.ocp.xslt.config.FrameworkConfig.load(FrameworkConfig.java:57)
+at com.qa.ocp.xslt.config.FrameworkConfig.<init>(FrameworkConfig.java:31)
+at com.qa.ocp.xslt.config.FrameworkConfig.get(FrameworkConfig.java:42)
+at com.qa.ocp.xslt.config.FrameworkConfigTest.missingDefaultConfigurationFailsFast(FrameworkConfigTest.java:99)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IllegalStateException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- missingDefaultConfigurationFailsFast -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="tearDown" finished-at="2026-12-14T23:08:08 SAST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="setUp" finished-at="2026-12-14T23:08:08 SAST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="requireExplainsMissingSettings()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="requireExplainsMissingSettings" finished-at="2026-12-14T23:08:08 SAST" duration-ms="13" status="PASS">
+          <exception class="java.lang.IllegalStateException">
+            <message>
+              <![CDATA[Missing required setting 'unit.test.missing'. Set it in config/*.properties, as -Dunit.test.missing=..., or as environment variable UNIT_TEST_MISSING]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.IllegalStateException: Missing required setting 'unit.test.missing'. Set it in config/*.properties, as -Dunit.test.missing=..., or as environment variable UNIT_TEST_MISSING
+at com.qa.ocp.xslt.config.FrameworkConfig.require(FrameworkConfig.java:87)
+at com.qa.ocp.xslt.config.FrameworkConfigTest.requireExplainsMissingSettings(FrameworkConfigTest.java:85)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.IllegalStateException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- requireExplainsMissingSettings -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="tearDown" finished-at="2026-12-14T23:08:08 SAST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="setUp" finished-at="2026-12-14T23:08:08 SAST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="typedAccessorsAndPathResolutionUseConfiguredDefaults()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="typedAccessorsAndPathResolutionUseConfiguredDefaults" finished-at="2026-12-14T23:08:08 SAST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- typedAccessorsAndPathResolutionUseConfiguredDefaults -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.ocp.xslt.config.FrameworkConfigTest@d706f19]" started-at="2026-12-14T23:08:08 SAST" name="tearDown" finished-at="2026-12-14T23:08:08 SAST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.ocp.xslt.config.FrameworkConfigTest -->
+    </test> <!-- Framework self-tests -->
+    <test started-at="2026-12-14T23:08:08 SAST" name="L1 stylesheet vs golden" finished-at="2026-12-14T23:08:09 SAST" duration-ms="1010">
+      <class name="com.qa.ocp.xslt.L1StylesheetTest">
+        <test-method signature="stylesheetMatchesGolden(com.qa.ocp.xslt.model.TestCase)[pri:0, instance:com.qa.ocp.xslt.L1StylesheetTest@57c758ac]" started-at="2026-12-14T23:08:09 SAST" name="stylesheetMatchesGolden" description="L1: stylesheet output matches the ACE golden file" data-provider="goldenCases" finished-at="2026-12-14T23:08:09 SAST" duration-ms="167" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ShipmentStatusCsvSample / TC01_three_events]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stylesheetMatchesGolden -->
+        <test-method signature="stylesheetMatchesGolden(com.qa.ocp.xslt.model.TestCase)[pri:0, instance:com.qa.ocp.xslt.L1StylesheetTest@57c758ac]" started-at="2026-12-14T23:08:09 SAST" name="stylesheetMatchesGolden" description="L1: stylesheet output matches the ACE golden file" data-provider="goldenCases" finished-at="2026-12-14T23:08:09 SAST" duration-ms="227" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ShipmentStatusSample / TC01_delivered]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stylesheetMatchesGolden -->
+        <test-method signature="stylesheetMatchesGolden(com.qa.ocp.xslt.model.TestCase)[pri:0, instance:com.qa.ocp.xslt.L1StylesheetTest@57c758ac]" started-at="2026-12-14T23:08:09 SAST" name="stylesheetMatchesGolden" description="L1: stylesheet output matches the ACE golden file" data-provider="goldenCases" finished-at="2026-12-14T23:08:09 SAST" duration-ms="95" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ShipmentStatusSample / TC02_in_transit_multiple_events]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stylesheetMatchesGolden -->
+        <test-method signature="stylesheetMatchesGolden(com.qa.ocp.xslt.model.TestCase)[pri:0, instance:com.qa.ocp.xslt.L1StylesheetTest@57c758ac]" started-at="2026-12-14T23:08:09 SAST" name="stylesheetMatchesGolden" description="L1: stylesheet output matches the ACE golden file" data-provider="goldenCases" finished-at="2026-12-14T23:08:09 SAST" duration-ms="134" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ShipmentStatusSample / TC03_special_characters]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stylesheetMatchesGolden -->
+        <test-method signature="stylesheetMatchesGolden(com.qa.ocp.xslt.model.TestCase)[pri:0, instance:com.qa.ocp.xslt.L1StylesheetTest@57c758ac]" started-at="2026-12-14T23:08:09 SAST" name="stylesheetMatchesGolden" description="L1: stylesheet output matches the ACE golden file" data-provider="goldenCases" finished-at="2026-12-14T23:08:09 SAST" duration-ms="108" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ShipmentStatusSample / TC04_no_events]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stylesheetMatchesGolden -->
+        <test-method signature="stylesheetMatchesGolden(com.qa.ocp.xslt.model.TestCase)[pri:0, instance:com.qa.ocp.xslt.L1StylesheetTest@57c758ac]" started-at="2026-12-14T23:08:09 SAST" name="stylesheetMatchesGolden" description="L1: stylesheet output matches the ACE golden file" data-provider="goldenCases" finished-at="2026-12-14T23:08:09 SAST" duration-ms="0" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ShipmentStatusSample / TC90_wrong_namespace_negative]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[ShipmentStatusSample / TC90_wrong_namespace_negative is a negative case (expect=error) - it runs at L2 only]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: ShipmentStatusSample / TC90_wrong_namespace_negative is a negative case (expect=error) - it runs at L2 only
+at com.qa.ocp.xslt.L1StylesheetTest.stylesheetMatchesGolden(L1StylesheetTest.java:40)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stylesheetMatchesGolden -->
+      </class> <!-- com.qa.ocp.xslt.L1StylesheetTest -->
+    </test> <!-- L1 stylesheet vs golden -->
+  </suite> <!-- XSLT Golden - L1 Stylesheet -->
+</testng-results>

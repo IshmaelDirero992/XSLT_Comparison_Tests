@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [XSLT Golden - L1 Stylesheet]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.qa.ocp.xslt.SummaryListener"/>
+  </listeners>
+  <test thread-count="5" name="Framework self-tests(failed)" verbose="0">
+    <classes>
+      <class name="com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="appliesFlowAndCaseFilters"/>
+        </methods>
+      </class> <!-- com.qa.ocp.xslt.discovery.GoldenCaseLoaderTest -->
+    </classes>
+  </test> <!-- Framework self-tests(failed) -->
+  <test thread-count="5" name="L1 stylesheet vs golden(failed)" verbose="0">
+    <classes>
+      <class name="com.qa.ocp.xslt.L1StylesheetTest">
+        <methods>
+          <include name="stylesheetMatchesGolden" invocation-numbers="5"/>
+        </methods>
+      </class> <!-- com.qa.ocp.xslt.L1StylesheetTest -->
+    </classes>
+  </test> <!-- L1 stylesheet vs golden(failed) -->
+</suite> <!-- Failed suite [XSLT Golden - L1 Stylesheet] -->
