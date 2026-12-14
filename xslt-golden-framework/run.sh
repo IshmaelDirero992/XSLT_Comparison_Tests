@@ -9,7 +9,7 @@ set -u
 cd "$(dirname "$0")"
 LEVEL="${1:-l1}"; FLOW="${2:-}"; ENVNAME="${3:-}"
 
-command -v java >/dev/null || { echo "[ERROR] Java not found. Install JDK 17 or later."; exit 1; }
+command -v java >/dev/null || { echo "[ERROR] Java not found. Install JDK 25 or later."; exit 1; }
 command -v mvn  >/dev/null || { echo "[ERROR] Maven not found. Install Maven 3.8+."; exit 1; }
 
 ARGS=(-B test "-Dsuite=testng-${LEVEL}.xml")

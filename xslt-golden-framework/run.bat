@@ -11,7 +11,7 @@ if "%LEVEL%"=="" set LEVEL=l1
 set FLOW=%~2
 set ENVNAME=%~3
 
-where java >nul 2>nul || (echo [ERROR] Java not found. Install JDK 17 or later and add it to PATH. & exit /b 1)
+where java >nul 2>nul || (echo [ERROR] Java not found. Install JDK 25 or later and add it to PATH. & exit /b 1)
 where mvn  >nul 2>nul || (echo [ERROR] Maven not found. Install Maven 3.8+ and add it to PATH. & exit /b 1)
 
 set ARGS=-B test -Dsuite=testng-%LEVEL%.xml

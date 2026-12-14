@@ -12,7 +12,7 @@ This framework compares the output of the XSLT flows with **golden files** captu
 
 ## 1. Prerequisites
 
-- **JDK 17 or later**. Check with `java -version`.
+- **JDK 25 or later**. Check with `java -version`.
 - **Maven 3.8 or later**. Check with `mvn -version`.
 - Internet access to Maven Central for the first run, which downloads XMLUnit, TestNG, the IBM MQ client and commons-net. If your company uses Nexus or Artifactory, see *Troubleshooting*.
 
